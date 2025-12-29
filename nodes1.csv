@@ -1,0 +1,15 @@
+name,group
+Endsome(T),color1
+ER(T),color2
+Golgi(T),color3
+Mitochondrion(T),color4
+Lysosome(T),color5
+SV(T),color6
+Endsome(N),color1
+ER(N),color2
+Golgi(N),color3
+Mitochondrion(N),color4
+Lysosome(N),color5
+SV(N),color6
+Fe3O4@TPP,color16
+Fe3O4,color17
